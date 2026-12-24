@@ -157,7 +157,7 @@
     "dependencies": {
         "crc": "3.8.0",
         "glob": "^7.1.4",
-        "semver": "6.3.0",
+        "semver": "6.3.2",
         "serialport": "^9.2.0"
     },
     "devDependencies": {
